@@ -1,0 +1,72 @@
+[cycle    0] reset, BootROM starts reading the manifest
+[cycle    0] SPI read issued, flash addr 0x0000
+[cycle    2] SPI data ready, DATA = 0x00000040
+[cycle    3] SPI read issued, flash addr 0x0004
+[cycle    5] SPI data ready, DATA = 0x00000030
+[cycle    6] SPI read issued, flash addr 0x0008
+[cycle    8] SPI data ready, DATA = 0x0FE91458
+[cycle    9] SPI read issued, flash addr 0x000C
+[cycle   11] SPI data ready, DATA = 0x9D36CDFB
+[cycle   12] SPI read issued, flash addr 0x0010
+[cycle   14] SPI data ready, DATA = 0xEFF576C0
+[cycle   15] SPI read issued, flash addr 0x0014
+[cycle   17] SPI data ready, DATA = 0xC439E582
+[cycle   18] SPI read issued, flash addr 0x0018
+[cycle   20] SPI data ready, DATA = 0x4A02B46A
+[cycle   21] SPI read issued, flash addr 0x001C
+[cycle   23] SPI data ready, DATA = 0xE8C26E47
+[cycle   24] SPI read issued, flash addr 0x0020
+[cycle   26] SPI data ready, DATA = 0xAD24658F
+[cycle   27] SPI read issued, flash addr 0x0024
+[cycle   29] SPI data ready, DATA = 0xB0111DF7
+[cycle   30] BootROM MAN_WAIT -> CHECK
+[cycle   31] BootROM CHECK -> COPY_ISSUE
+[cycle   31] SPI read issued, flash addr 0x0040
+[cycle   33] SPI data ready, DATA = 0x44414552
+[cycle   33] SRAM write 0x0400 <= 0x44414552 by bootrom
+[cycle   34] SPI read issued, flash addr 0x0044
+[cycle   36] SPI data ready, DATA = 0x78302020
+[cycle   36] SRAM write 0x0404 <= 0x78302020 by bootrom
+[cycle   37] SPI read issued, flash addr 0x0048
+[cycle   39] SPI data ready, DATA = 0x30303030
+[cycle   39] SRAM write 0x0408 <= 0x30303030 by bootrom
+[cycle   40] SPI read issued, flash addr 0x004C
+[cycle   42] SPI data ready, DATA = 0x30303130
+[cycle   42] SRAM write 0x040C <= 0x30303130 by bootrom
+[cycle   43] SPI read issued, flash addr 0x0050
+[cycle   45] SPI data ready, DATA = 0x31722420
+[cycle   45] SRAM write 0x0410 <= 0x31722420 by bootrom
+[cycle   46] SPI read issued, flash addr 0x0054
+[cycle   48] SPI data ready, DATA = 0x4952570A
+[cycle   48] SRAM write 0x0414 <= 0x4952570A by bootrom
+[cycle   49] SPI read issued, flash addr 0x0058
+[cycle   51] SPI data ready, DATA = 0x30204554
+[cycle   51] SRAM write 0x0418 <= 0x30204554 by bootrom
+[cycle   52] SPI read issued, flash addr 0x005C
+[cycle   54] SPI data ready, DATA = 0x30303078
+[cycle   54] SRAM write 0x041C <= 0x30303078 by bootrom
+[cycle   55] SPI read issued, flash addr 0x0060
+[cycle   57] SPI data ready, DATA = 0x30323030
+[cycle   57] SRAM write 0x0420 <= 0x30323030 by bootrom
+[cycle   58] SPI read issued, flash addr 0x0064
+[cycle   60] SPI data ready, DATA = 0x72242030
+[cycle   60] SRAM write 0x0424 <= 0x72242030 by bootrom
+[cycle   61] SPI read issued, flash addr 0x0068
+[cycle   63] SPI data ready, DATA = 0x41480A31
+[cycle   63] SRAM write 0x0428 <= 0x41480A31 by bootrom
+[cycle   64] SPI read issued, flash addr 0x006C
+[cycle   66] SPI data ready, DATA = 0x0A0A544C
+[cycle   66] SRAM write 0x042C <= 0x0A0A544C by bootrom
+[cycle   67] BootROM COPY_WAIT -> VERIFY
+[cycle   67] Ascon verification requested
+[cycle   68] Ascon result: PASS
+[cycle   68] BootROM VERIFY -> VERIFY_WAIT
+[cycle   69] BootROM VERIFY_WAIT -> PASS
+[cycle   69] CPU released, program loaded from SRAM 0x0400
+[cycle   69] CPU executes READ 0x00000100 $r1
+[cycle   69] SRAM read 0x0100 by cpu
+[cycle   70] CPU executes WRITE 0x00000200 $r1
+[cycle   70] SRAM write 0x0200 <= 0xC0DEF00D by cpu
+[cycle   70] CPU $r1 <= 0xC0DEF00D
+[cycle   71] CPU executes HALT
+[cycle   72] CPU halted
