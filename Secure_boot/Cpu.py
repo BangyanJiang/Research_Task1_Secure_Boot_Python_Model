@@ -7,7 +7,7 @@ class Cpu:
         self.sram = sram
         self.program = []
         self.rst()
-
+ 
     def rst(self) -> None:
         self.reset_n = 0
         self.next_pc = 0
